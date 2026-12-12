@@ -172,12 +172,17 @@ These improvements would help determine whether the learned navigation strategy 
 
 ## Repository Contents
 
+
+## Repository Contents
+
 | File | Description |
 |---|---|
-| `TreasureHuntGame_DeannaTalton.ipynb` | Completed notebook containing the intelligent agent, training algorithm, recorded results, and evaluation |
-| `README.md` | Project documentation, implementation summary, and computer science reflection |
+| `TreasureHuntGame_DeannaTalton.ipynb` | Completed Jupyter Notebook containing the deep Q-learning implementation, training experiments, and evaluation results |
+| `TreasureHuntGame_DeannaTalton.html` | Exported HTML version of the notebook, including code, documentation, and successful training results |
+| `README.md` | Project overview, technical documentation, performance metrics, and computer science reflection |
 
-The project uses the course-provided `TreasureMaze.py` and `GameExperience.py` supporting modules. These modules are identified separately from my implementation contributions.
+The project also uses the course-provided `TreasureMaze.py` and `GameExperience.py` modules, which support the maze environment and experience replay functionality.
+
 
 ## Key Takeaway
 
